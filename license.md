@@ -192,6 +192,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Apex Legends · Updated 2026-12-06 · Shared under the MIT License*
+*Apex Legends · Updated 2026-12-07 · Shared under the MIT License*
 
-<!-- updated 2026-12-06 -->
+<!-- updated 2026-12-07 -->
